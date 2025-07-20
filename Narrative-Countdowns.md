@@ -38,7 +38,7 @@ The countdown automatically decreases on spotlight change.
 
 **Character Attack**
 
-The countdown automatically decreases when a character gets hit.
+The countdown automatically decreases whenever an `AttackAction` is successfully used.
 
 **Custom**
 
