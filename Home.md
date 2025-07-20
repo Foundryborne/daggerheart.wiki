@@ -13,8 +13,8 @@ Welcome to the Foundryborne Daggerheart wiki!
 [Actor Bars](https://github.com/Foundryborne/daggerheart/wiki/Actor-Bars)
 
 
-`
-This product includes materials from the
+
+`This product includes materials from the
 Daggerheart System Reference Document 1.0, ©
 Critical Role, LLC. under the terms of the
 Darrington Press Community Gaming (DPCGL)
