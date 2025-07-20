@@ -3,7 +3,7 @@ This page explains the different configuration settings for the Foundry system.
 You can find the system settings under Foundry's _Game Settings_ Tab in the sidebar, and then under the _Configure Settings_ button.
 In the Game Settings window you will then find the Daggerheart section in the left sidebar.
 
-<img ## width="807" height="707" alt="image" src="https://github.com/user-attachments/assets/1f8b6faa-d856-4a58-a94e-e8be38862f7e" />
+<img width="807" height="707" alt="image" src="https://github.com/user-attachments/assets/1f8b6faa-d856-4a58-a94e-e8be38862f7e" />
 
 ## Automation Settings
 
