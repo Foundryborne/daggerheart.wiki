@@ -30,4 +30,22 @@ You can also use the _Toggle Simple View_ button in the window titlebar to switc
 
 <img width="449" height="181" alt="image" src="https://github.com/user-attachments/assets/ad8ad9cf-fd3d-414c-bda0-90673c072a26" />
 
+### Countdown Types
+
+**Spotlight**
+
+The countdown automatically decreases on spotlight change.
+
+**Character Attack**
+
+The countdown automatically decreases when a character gets hit.
+
+**Custom**
+
+The countdown only change when left- or right-clicking on it.
+
+
+## Using the Narrative Countdown
+
+In the simple view, left-clicking a countdown will lower the current value, and right-clicking it will increase the value.
 
