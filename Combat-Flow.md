@@ -1,0 +1,1 @@
+This page gives an insight in how to handle combat
