@@ -1,0 +1,1 @@
+This page explains the different configuration settings for the Foundry system.
