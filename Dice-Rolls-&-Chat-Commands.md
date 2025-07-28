@@ -13,10 +13,10 @@ This command performs a Duality roll with various optional parameters that can b
 
 ## Text Enrichment
 Text enrichment is when you write something, and it's transformed into something useful in that text. This works in any text, such as chat, journals, item descriptions etc.
-* `[[/dr]]`
 
 ### Duality Button
 This enrichment makes a Duality Roll button. Clicking this button performs a Duality Roll with various optional parameters (see the Duality Roll chat command for details).
+* `[[/dr]]`
 
 ### Template
 This enrichment makes a Template button. Clicking this button creates a Template for you to place on the canvas.
