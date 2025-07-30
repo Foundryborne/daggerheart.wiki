@@ -8,6 +8,7 @@ This command performs a Duality roll with various optional parameters that can b
 * `/dr` - Rolls a Duality Roll.
 * `/dr difficulty=12` - Rolls a Duality Roll with difficulty 12.
 * `/dr trait=strength` - Rolls a Strength Check Duality Roll.
+* `/dr reaction=true` - Rolls a Duality Roll preset as a reaction.
 * `/dr advantage=true` - Rolls a Duality Roll with advantage (d6).
 * `/dr disadvantage=true` - Rolls a Duality Roll with disadvantage (d6).
 
@@ -17,6 +18,7 @@ Text enrichment is when you write something, and it's transformed into something
 ### Duality Button
 This enrichment makes a Duality Roll button. Clicking this button performs a Duality Roll with various optional parameters (see the Duality Roll chat command for details).
 * `[[/dr]]`
+* `[[/dr reaction=true trait=instinct difficulty=16]]{Petryifying Gaze}` - A reaction button with a flavor label.
 
 ### Template
 This enrichment makes a Template button. Clicking this button creates a Template for you to place on the canvas.
