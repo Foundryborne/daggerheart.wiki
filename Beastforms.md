@@ -56,3 +56,10 @@ The Mythic Beast works the same as the Legendary Beast above, it is just stronge
 <img width="591" height="768" alt="image" src="https://github.com/user-attachments/assets/3df6ed08-8534-4473-afce-b69196612853" />
 
 
+## Custom Token Art
+You can edit the beastform item and set custom token artwork and dimensions there:
+
+<img width="607" height="256" alt="image" src="https://github.com/user-attachments/assets/a79676b0-fd6c-4eeb-87b6-4eefa01e04ed" />
+
+They will automatically be applied when the appropriate beastform transformation is active.
+
