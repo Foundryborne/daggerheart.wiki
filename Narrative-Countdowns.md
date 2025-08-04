@@ -8,15 +8,15 @@ At the end of Foundrys "Journal" pane you can find the _Narrative Countdowns_ bu
 
 Clicking that button opens the Narrative Countdowns window
 
-<img width="439" height="367" alt="image" src="https://github.com/user-attachments/assets/0b8ff983-0be4-4705-873c-7b49db18079c" />
+<img width="382" height="319" alt="image" src="https://github.com/user-attachments/assets/871463b5-dfae-49cf-bbde-38435b709cf2" />
 
 Using the "Add Countdown" button you can add a new countdown:
 
-<img width="439" height="367" alt="image" src="https://github.com/user-attachments/assets/d2dd9d06-a98c-47d9-b636-e997d17b11c5" />
+<img width="382" height="319" alt="image" src="https://github.com/user-attachments/assets/d591f21f-f8b6-4094-a7af-0ce5473a7fde" />
 
 Then you can set the name for the new countdown, the current and maximum value for the countdown, and the type
 
-<img width="439" height="367" alt="image" src="https://github.com/user-attachments/assets/12148a11-3fc0-40b1-8126-a21960d0e2bd" />
+<img width="172" height="135" alt="image" src="https://github.com/user-attachments/assets/c8021ae3-69ff-4f0d-b593-1ab0160bf0d6" />
 
 For the countdown type you have these options:
 
@@ -28,7 +28,7 @@ Which will be explained below. You can also set a custom icon for the image by c
 
 You can also use the _Toggle Simple View_ button in the window titlebar to switch to a more simple view, which is especially useful when having multiple countdowns active.
 
-<img width="449" height="181" alt="image" src="https://github.com/user-attachments/assets/ad8ad9cf-fd3d-414c-bda0-90673c072a26" />
+<img width="384" height="318" alt="image" src="https://github.com/user-attachments/assets/a9a32651-fd8c-4290-b969-7c83c5634885" />
 
 ### Countdown Types
 
