@@ -7,6 +7,7 @@ The first step is to add all Actors (Players, Adversaries, Companions, NPCs...) 
 <img width="168" height="145" alt="image" src="https://github.com/user-attachments/assets/3c3f98ca-9329-4939-97b2-01c8ee9f9772" />
 (This is a default FoundryVTT feature)
 
+
 All selected actors should now appear in the combat tracker. If any actors are missing or arrive to the scene later you can still add them while combat is in progress.
 
 <img width="36" height="36" alt="image" src="https://github.com/user-attachments/assets/b60816cb-4c65-49e1-bd77-68e097f84ede" />
