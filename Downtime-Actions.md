@@ -37,3 +37,10 @@ You can always hover over any of the options to see more details:
 
 <img width="315" height="113" alt="image" src="https://github.com/user-attachments/assets/26581e8c-0ba6-4ef9-af87-a66563a644e7" />
 
+
+## Homebrew
+
+You can configure which and how many downtime options are available in the homebrew options for the system settings.
+
+<img width="575" height="490" alt="image" src="https://github.com/user-attachments/assets/f230105f-660b-41f7-8b06-bae53dea9221" />
+
