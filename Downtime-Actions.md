@@ -16,7 +16,7 @@ When you click an option it gets highlighted and 1 gets added next to it:
 
 <img width="318" height="320" alt="image" src="https://github.com/user-attachments/assets/0fc335d0-28d2-4e1a-b31c-3ff939a804f5" />
 
-Right-clicking an option allows you to deselect it to make a different choice. You can also select the same option twice:
+Right-clicking an option allows you to deselect it to make a different choice. You can also select the same option multiple times:
 
 <img width="318" height="320" alt="image" src="https://github.com/user-attachments/assets/11e4495f-d859-4c4a-aa8f-5edac9dd3620" />
 
