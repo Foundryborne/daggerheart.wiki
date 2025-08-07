@@ -1,6 +1,6 @@
 All newly created player character _Actors_ (which is what Foundry calls them) start at Level 0. In this stage the GM (or anyone with enough permissions) can set up the artwork, token graphics, vision, etc. In order to get to Level 1 to start playing the Game you need to click the _Character Setup_ button, just in front of the Level display on your character sheet:
 
-<img width="166" height="50" alt="image" src="https://github.com/user-attachments/assets/891c6dd5-f3fa-4e4d-b76e-b7fc72dcc00f" />
+<img width="870" height="752" alt="image" src="https://github.com/user-attachments/assets/bb2760e3-67ba-4ff3-aed9-1af8ed7cdc05" />
 
 
 This will open the Character Setup window:
