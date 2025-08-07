@@ -25,15 +25,6 @@ In the Automation Settings you can enable and disable the automation for hope & 
 Under the Homebrew settings you can change the maximum value for the Fear Tracker, how many domains can be added to each class, how many domain cards can be active int he loadout, and the initial Trait modifiers for character creation, as well as overwrite the currency names and configure the amount and type of short and long rest downtime moves.
 
 
-## Range Settings
-
-
-<img width="598" height="346" alt="image" src="https://github.com/user-attachments/assets/cae4f90a-e404-4001-8a0d-10816ccca738" />
-
-
-In the Range Settings you can enable and disable the custom range brackets Daggerheart is using, as well as change their default values.
-
-
 ## Appearance Settings
 
 
@@ -47,7 +38,7 @@ You can also disable the display of Foundry Status Effects, and the Dice So Nice
 ## Variant Rules
 
 
-<img width="599" height="194" alt="image" src="https://github.com/user-attachments/assets/d971e25e-bf3c-4ea4-a8dd-26bb4ca538de" />
+<img width="749" height="480" alt="image" src="https://github.com/user-attachments/assets/d5ee6c1c-6e41-44f0-8601-dd74471c98b0" />
 
 
-Variant Rules settings for the action tracker.
+Variant Rules settings for the action tracker, and range settings for measuring on the canvas in "daggerheart units".
