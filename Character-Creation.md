@@ -9,7 +9,7 @@ This will open the Character Setup window:
 
 ## Ancestry
 
-You will be guided through the character creation process. At first, you have to select your Ancestry. Clicking the big _Select Ancestry_ + button opens the default compendium for ancestries, where you can just drag it onto the empty spot. If you have additional compendiums with (custom) ancestries you can manually open them and drag the ancestry onto the window from there.
+You will be guided through the character creation process. At first, you have to select your Ancestry. Clicking the big _Select Ancestry_ + button opens the compendium browser for ancestries, where you can just drag it onto the empty spot.
 
 <img width="698" height="571" alt="image" src="https://github.com/user-attachments/assets/141dcb4e-7afd-4d71-b3fb-0e58878dfb25" />
 
@@ -21,7 +21,7 @@ You can also click the _Mixed Ancestry_ button for combining two existing ancest
 
 ## Community
 
-In the next option you will choose your community. The same rules apply: the default SRD compendium will open automatically, but you can manually choose any other source for a community option.
+In the next option you will choose your community. The same rules apply: the default compendium browser will open automatically, from where you can drag the community into the open field.
 
 <img width="699" height="495" alt="image" src="https://github.com/user-attachments/assets/5dde1eed-0048-4b94-ae8d-5a9512a4ef2e" />
 
@@ -36,7 +36,7 @@ and subclass
 
 <img width="693" height="487" alt="image" src="https://github.com/user-attachments/assets/4620096d-d3b0-461f-9469-75f93b0be46c" />
 
-with the default SRD compendium opening automatically, but custom options being available as well.
+with the default compendium browser opening automatically.
 
 ## Traits
 
@@ -64,7 +64,7 @@ Technically you can now click the "Finish Character Setup" button, but there is 
 
 ## Equipment
 
-The Equipment works similar to the previous sections, where you have to make choices based on the available compendium items.
+The Equipment works similar to the previous sections, where you have to make choices based on the available items.
 
 <img width="693" height="850" alt="image" src="https://github.com/user-attachments/assets/c887c5c7-af35-4ce6-80e2-943b996d02d1" />
 
