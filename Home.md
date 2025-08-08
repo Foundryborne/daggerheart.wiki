@@ -4,6 +4,8 @@ Welcome to the Foundryborne Daggerheart wiki!
 
 [Character Creation](https://github.com/Foundryborne/daggerheart/wiki/Character-Creation)
 
+[Compendium Browser](https://github.com/Foundryborne/daggerheart/wiki/Compendium-Browser)
+
 [Beastforms](https://github.com/Foundryborne/daggerheart/wiki/Beastforms)
 
 [Downtime Actions](https://github.com/Foundryborne/daggerheart/wiki/Downtime-Actions)
