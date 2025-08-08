@@ -119,6 +119,11 @@ The inventory holds all your equipment and items, Neatly sorted and searchable:
 
 Under the search and filter bar you will see your characters currencies, then the weapons, armor, consumables, and loot. Any item your character requires should appear here.
 
+This is also where you can find the Compendium Browser
+
+<img width="204" height="67" alt="image" src="https://github.com/user-attachments/assets/966627c8-a009-44a2-a33a-3499f1d796b6" />
+
+
 ### Biography
 
 In the Biography you can note additional information about your character.
