@@ -16,6 +16,8 @@ Welcome to the Foundryborne Daggerheart wiki!
 
 [Narrative Countdowns](https://github.com/Foundryborne/daggerheart/wiki/Narrative-Countdowns)
 
+[Known Issues & Workarounds](https://github.com/Foundryborne/daggerheart/wiki/Known-Issues-and-Workarounds)
+
 [Dice Rolls & Chat Commands](https://github.com/Foundryborne/daggerheart/wiki/Dice-Rolls-&-Chat-Commands)
 
 [System Settings](https://github.com/Foundryborne/daggerheart/wiki/System-Settings)
