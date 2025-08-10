@@ -36,6 +36,7 @@ then right-click and pin version 1.0.0 until there is a fix for it.
   - This issue is currently being investigated and seems to be related to the Dice So Nice integration. If you have this bug appear without having the Dice So Nice module *installed* please let us know!
 - It is currently not possible to use custom icons for the fear tracker, only the 2 default options are available.
   - We are planning to provide more options, including a fully custom icon option, in the future.
+- An issue where the Dire Bats difficulty keeps raising every time their adversary sheet is being opened.
 
 
 ### Wizard
