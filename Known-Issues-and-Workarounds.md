@@ -7,6 +7,12 @@ Unfortunately the `Unofficial Daggerheart` System (aka `Daggerheart Core` or now
 Install version `1.0.0` explicitly or use the manifest link https://github.com/Foundryborne/daggerheart/releases/download/1.0.0/system.json
 then right-click and pin version 1.0.0 until there is a fix for it.
 
+## Players unable to roll Damage
+
+In order for players to make Damage rolls (not just attack rolls) they need to have the Character actor claimed in the player setup.
+
+This is a default Foundry functionality. They should get prompted to pick their characters on the first login, or they can right-click their names in the user list (bottom left corner) and select `User configuration`
+
 ## Other known issues
 
 - Anything that has a cost (hope, stress, fear) should remove that resource, even if it does not have a mechanical action attached to it.
