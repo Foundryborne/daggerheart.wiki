@@ -66,6 +66,7 @@ This is a default Foundry functionality. They should get prompted to pick their 
 
 - when having a shield equipped the beastform attack does not show up correctly.
   - You can temporarily unequip the shield to make it show up. A fix is already in the works.
+- An issue with Beastforms being dropped not returning the player character to their previous state, leaving features on the player and their token transformed.
 
 ### Warrior
 
