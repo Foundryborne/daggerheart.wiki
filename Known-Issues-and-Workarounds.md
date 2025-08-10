@@ -32,6 +32,7 @@ then right-click and pin version 1.0.0 until there is a fix for it.
   - This is just a display issue, the mechanics are working correctly. It will be fixed in the Care Package 1 patch.
 - An issue where all portraits are centered on character, adversary and companion sheets, leading to cut off artwork in some cases.
   - A fix for this is already being implemented and will ship with the Care Package 1 patch.
+  - As a workaround please make sure you use a square image as the portrait.
 - An issue where in some cases dice rolls are not showing up in chat for all users until they reload the page.
   - This issue is currently being investigated and seems to be related to the Dice So Nice integration. If you have this bug appear without having the Dice So Nice module *installed* please let us know!
 - It is currently not possible to use custom icons for the fear tracker, only the 2 default options are available.
