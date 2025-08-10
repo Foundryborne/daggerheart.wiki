@@ -37,6 +37,7 @@ Currently no workaround, as it is just a display issue. Will be fixed in Care Pa
 
 - Anything that has a cost (hope, stress, fear) should remove that resource, even if it does not have a mechanical action attached to it.
 - Death Moves currently have to be rolled manually and are not yet automated
+- When an adversary or player is defeated their token does not update to reflect that, only the portrait is getting an overlay. This will be fixed soon.
 
 ### Wizard
 
