@@ -57,9 +57,10 @@ The Mythic Beast works the same as the Legendary Beast above, it is just stronge
 
 
 ## Custom Token Art
-You can edit the beastform item and set custom token artwork and dimensions there:
+Please import the beast form item that you want to set a custom token for from the compendium into your world, and then edit the item:
 
 <img width="607" height="256" alt="image" src="https://github.com/user-attachments/assets/a79676b0-fd6c-4eeb-87b6-4eefa01e04ed" />
 
 They will automatically be applied when the appropriate beastform transformation is active.
 
+The world beastform item of the same name will take priority over the compendium entry.
