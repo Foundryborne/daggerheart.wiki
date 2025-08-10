@@ -34,6 +34,8 @@ then right-click and pin version 1.0.0 until there is a fix for it.
   - A fix for this is already being implemented and will ship with the Care Package 1 patch.
 - An issue where in some cases dice rolls are not showing up in chat for all users until they reload the page.
   - This issue is currently being investigated and seems to be related to the Dice So Nice integration. If you have this bug appear without having the Dice So Nice module *installed* please let us know!
+- It is currently not possible to use custom icons for the fear tracker, only the 2 default options are available.
+  - We are planning to provide more options, including a fully custom icon option, in the future.
 
 
 ### Wizard
