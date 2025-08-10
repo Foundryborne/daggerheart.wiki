@@ -7,8 +7,16 @@ Unfortunately the `Unofficial Daggerheart` System (aka `Daggerheart Core` or now
 Install version `1.0.0` explicitly or use the manifest link https://github.com/Foundryborne/daggerheart/releases/download/1.0.0/system.json
 then right-click and pin version 1.0.0 until there is a fix for it.
 
+## When creating a new character the compendium browser is showing all the subclasses
+
+This is unfortunately a known bug. The filtering is not currently working in the compendium browser
+
+### Workaround
+
+you can open the Subclass compendium, where they are sorted into folders for each class.
 
 ## I can't see the range on adversary attacks
+
 The range is saved in the attack itself, you can see it by editing the adversary. It should have been displayed in the sidebar, but there is a bug that currently prevents this information from showing up. It will be fixed in the Care Package 1 patch.
 
 ### Workaround
