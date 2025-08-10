@@ -55,6 +55,7 @@ Currently no workaround, as it is just a display issue. Will be fixed in Care Pa
   - An issue where the level filter does not work correctly for the chosen subclass domain.
 - An issue that prevented the roll-able tables for Loot and Consumables to be included with the system.
   - You can manually create the roll tables from the Loot and Consumables compendium as a workaround.
+- it is currently not possible to change a class or subclass after finishing character creation. This is intended, but the team is exploring if it is possible to allow this in the future.
 
 ### Wizard
 
