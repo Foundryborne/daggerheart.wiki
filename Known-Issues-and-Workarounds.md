@@ -51,3 +51,7 @@ Currently no workaround, as it is just a display issue. Will be fixed in Care Pa
 
 - *Strange Patterns*: the value can be saved, but there is no automation attached to it yet
 - *Face Your Fear*: currently has no mechanics attached to it, but you can simply add `1d10` in the situational bonus field when making the roll.
+
+### Druid
+
+- when having a shield equipped the beastform attack does not show up correctly. You can temporarily unequip the shield to make it show up. A fix is already in the works.
