@@ -53,6 +53,8 @@ Currently no workaround, as it is just a display issue. Will be fixed in Care Pa
   - Some features are not correctly getting added - As a Workaround you can drag the same subclass onto the character sheet again after level up is complete
   - An error message is getting displayed. This can be ignored, as it might be related to the above issue.
   - An issue where the level filter does not work correctly for the chosen subclass domain.
+- An issue that prevented the roll-able tables for Loot and Consumables to be included with the system.
+  - You can manually create the roll tables from the Loot and Consumables compendium as a workaround.
 
 ### Wizard
 
