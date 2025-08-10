@@ -49,6 +49,10 @@ Currently no workaround, as it is just a display issue. Will be fixed in Care Pa
 -Several display issues where names or description are not shown correctly and instead show a localization string.
   - this also applies to custom domains.
 - An issue with the level up mechanic, where the next Tier options are not available if you level up multiple levels at the same time. As a Workaround you can level up 1 level individually.
+- Several issues where there is an error message when selecting the multiclass option.
+  - Some features are not correctly getting added - As a Workaround you can drag the same subclass onto the character sheet again after level up is complete
+  - An error message is getting displayed. This can be ignored, as it might be related to the above issue.
+  - An issue where the level filter does not work correctly for the chosen subclass domain.
 
 ### Wizard
 
