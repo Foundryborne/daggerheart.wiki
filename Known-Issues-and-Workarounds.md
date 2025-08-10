@@ -48,7 +48,8 @@ then right-click and pin version 1.0.0 until there is a fix for it.
 
 ### Druid
 
-- when having a shield equipped the beastform attack does not show up correctly. You can temporarily unequip the shield to make it show up. A fix is already in the works.
+- when having a shield equipped the beastform attack does not show up correctly.
+  - You can temporarily unequip the shield to make it show up. A fix is already in the works.
 
 ### Warrior
 
