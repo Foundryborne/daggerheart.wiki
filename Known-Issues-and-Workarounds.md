@@ -43,7 +43,14 @@ then right-click and pin version 1.0.0 until there is a fix for it.
 
 - *Strange Patterns*: the value can be saved, but there is no automation attached to it yet
 - *Face Your Fear*: currently has no mechanics attached to it, but you can simply add `1d10` in the situational bonus field when making the roll.
+- An issue where a School of Knowledge Wizard can only choose two domain cards on character creation.
+  - As a workaround you can add additional Domain Cards to the character sheet manually.
 
 ### Druid
 
 - when having a shield equipped the beastform attack does not show up correctly. You can temporarily unequip the shield to make it show up. A fix is already in the works.
+
+### Warrior
+
+- An issue where Warriors can only select a single 2-Hand weapon during character creation.
+  - It is currently not possible to ignore weapon burden while in character creation. As a Workaround you can add the desired weapons manually.
