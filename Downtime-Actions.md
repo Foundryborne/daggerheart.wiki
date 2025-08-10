@@ -8,7 +8,7 @@ Your character sheet has two buttons for downtime actions.
 
 <img width="108" height="75" alt="image" src="https://github.com/user-attachments/assets/e2f09ff5-7f72-4c08-98e0-d609c1fff079" />
 
-when using the short rest button you get a selection of short rest options presented. The type and amount of available options depend on what the GM has set up in advance and your ancestry, community, and class choices. By default two options from the standard Daggerheart options are available (depending on character options):
+When using the short rest button you get a selection of short rest options presented. The type and amount of available options depend on what the GM has set up in advance and your ancestry, community, and class choices. By default two options from the standard Daggerheart options are available (depending on character options):
 
 <img width="318" height="320" alt="image" src="https://github.com/user-attachments/assets/ea32b6e8-b77c-46fd-b07a-4dd2b51fdce8" />
 
