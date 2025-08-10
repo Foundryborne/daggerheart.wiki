@@ -29,6 +29,8 @@ then right-click and pin version 1.0.0 until there is a fix for it.
   - Please set your Foundry theme to "dark" until we fully support the "light" theme as well.
 - An issue where damage rolls say that they deal x Hit Points damage instead of just x Damage.
   - This is just a display issue, the mechanics are working correctly. It will be fixed in the Care Package 1 patch.
+- An issue where all portraits are centered on character, adversary and companion sheets, leading to cut off artwork in some cases.
+  - A fix for this is already being implemented and will ship with the Care Package 1 patch.
 
 
 ### Wizard
