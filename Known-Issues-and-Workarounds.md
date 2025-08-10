@@ -4,8 +4,8 @@ Unfortunately the `Unofficial Daggerheart` System (aka `Daggerheart Core` or now
 
 ### Workaround
 
-Install version `1.0.0` explicitly or use the manifest link https://github.com/Foundryborne/daggerheart/releases/download/1.0.0/system.json
-then right-click and pin version 1.0.0 until there is a fix for it.
+Install version `1.0.1` explicitly or use the manifest link https://github.com/Foundryborne/daggerheart/releases/download/1.0.1/system.json
+then right-click and pin version 1.0.1 until there is a fix for it.
 
 ## Players unable to roll Damage
 
