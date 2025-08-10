@@ -8,6 +8,14 @@ Install version `1.0.0` explicitely or use the manifest link https://github.com/
 then right-click and pin version 1.0.0 until there is a fix for it.
 
 
+## I can't see the range on adversary attacks
+The range is saved in the attack itself, you can see it by editing the adversary. It should have been displayed in the sidebar, but there is a bug that currently prevents this information from showing up. It will be fixed in the Care Package 1 patch.
+
+### Workaround
+
+No known Workarounds, but the upcoming Care Package 1 patch will fix it.
+
+
 ## Everything looks weird and I can't read text
 
 The most likely cause is that you are using the "light" theme. We only support the "dark" theme currently, but will update the system in the future to support both.
