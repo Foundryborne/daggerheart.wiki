@@ -11,7 +11,14 @@ then right-click and pin version 1.0.0 until there is a fix for it.
 
 In order for players to make Damage rolls (not just attack rolls) they need to have the Character actor claimed in the player setup.
 
-This is a default Foundry functionality. They should get prompted to pick their characters on the first login, or they can right-click their names in the user list (bottom left corner) and select `User configuration`
+This is a default Foundry functionality. They should get prompted to pick their characters on the first login, or they can right-click their names in the user list (bottom left corner)
+
+<img width="229" height="135" alt="image" src="https://github.com/user-attachments/assets/77911686-7c39-4da8-af06-cfa4b3cb2f9e" />
+
+ and select `User configuration`
+
+<img width="473" height="260" alt="image" src="https://github.com/user-attachments/assets/415312a2-4879-4f02-b37b-a732dc8f25f4" />
+
 
 ## Other known issues
 
