@@ -1,6 +1,6 @@
 Beastforms are a feature specific to the Druid class.
 
-In your hharacters Feature tab you will find the Beastform class feature.
+In your characters Feature tab you will find the Beastform class feature.
 
 <img width="551" height="82" alt="image" src="https://github.com/user-attachments/assets/2aee6e2c-2432-466f-acba-20c0243cc396" />
 
