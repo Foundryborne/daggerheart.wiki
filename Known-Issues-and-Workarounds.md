@@ -25,6 +25,7 @@ Unfortunately the `Unofficial Daggerheart` System (aka `Daggerheart Core` or now
 Install version `1.0.0` explicitely or use the manifest link https://github.com/Foundryborne/daggerheart/releases/download/1.0.0/system.json
 then right-click and pin version 1.0.0 until there is a fix for it.
 
+
 ## Everything looks weird and I can't read text
 
 The most likely cause is that you are using the "light" theme. We only support the "dark" theme currently, but will update the system in the future to support both.
@@ -32,6 +33,7 @@ The most likely cause is that you are using the "light" theme. We only support t
 ### Workaround
 
 Change the foundry theme from "light" to "dark"
+
 
 ## The rolls say Hit Point Damage, which is incorrect
 
