@@ -10,7 +10,8 @@ then right-click and pin version 1.0.0 until there is a fix for it.
 ## Other known issues
 
 - Anything that has a cost (hope, stress, fear) should remove that resource, even if it does not have a mechanical action attached to it.
-- Death Moves currently have to be rolled manually and are not yet automated
+- Death Moves currently have to be rolled manually and are not yet automated.
+- Tag team rolls are not currently automated as we first need to implement a way for the players to choose which roll to use.
 - When an adversary or player is defeated their token does not update to reflect that, only the portrait is getting an overlay. This will be fixed soon.
 -Several display issues where names or description are not shown correctly and instead show a localization string.
   - this also applies to custom domains.
