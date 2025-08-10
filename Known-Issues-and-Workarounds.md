@@ -48,6 +48,7 @@ Currently no workaround, as it is just a display issue. Will be fixed in Care Pa
 - When an adversary or player is defeated their token does not update to reflect that, only the portrait is getting an overlay. This will be fixed soon.
 -Several display issues where names or description are not shown correctly and instead show a localization string.
   - this also applies to custom domains.
+- An issue with the level up mechanic, where the next Tier options are not available if you level up multiple levels at the same time. As a Workaround you can level up 1 level individually.
 
 ### Wizard
 
