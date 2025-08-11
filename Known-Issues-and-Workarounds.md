@@ -31,7 +31,7 @@ This is a default Foundry functionality. They should get prompted to pick their 
 - It is currently not possible to change a class or subclass after finishing character creation. This is intended, but the team is exploring if it is possible to allow this in the future.
 - An issue where the Subclasses are not filtered in the Compendium Browser during character creation. We are working on a fix for this.
   - As a workaround you can open the Subclasses Compendium and drag in the subclass item from there. In the compendium subclasses are sorted into folders for each class.
-- An issue that prevents adversaries main attacks stats to be displayed in the sidebar (like Range). This will be fixed in the Care Package 1 patch.
+- An issue that prevents adversaries main attacks stats to be displayed in the sidebar (like Range). This will be fixed in the Care Package 2 patch.
 - The system currently displays some sheets and windows incorrectly when the "light" theme is selected in Foundry. This makes some texts hard to read.
   - Please set your Foundry theme to "dark" until we fully support the "light" theme as well.
 - An issue where damage rolls say that they deal x Hit Points damage instead of just x Damage.
