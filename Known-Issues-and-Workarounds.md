@@ -46,7 +46,7 @@ This is a default Foundry functionality. They should get prompted to pick their 
 - An issue where all flying creatures difficulty keeps raising every time their adversary sheet is being opened.
 - An issue that is preventing custom subclasses and classes to work correctly. This is currently being investigated.
 - An issue with level up advancements when experience bonus is selected.
-- An issue where the new feature to share features between Adversaries is not working.
+
 
 ### Rogue
 
@@ -58,8 +58,7 @@ This is a default Foundry functionality. They should get prompted to pick their 
 - *Face Your Fear*: currently has no mechanics attached to it, but you can simply add `1d10` in the situational bonus field when making the roll.
 - An issue where a School of Knowledge Wizard can only choose two domain cards on character creation.
   - As a workaround you can add additional Domain Cards to the character sheet manually.
-- An issue with Homebrew Domains where the icon is not displayed, and instead a grey square is shown.
-  - Currently only images with a transparent background are supported, either png or svg files. You can find a bunch in Foundrys Core Files under `icons/svg/`
+
 
 
 ### Warrior
