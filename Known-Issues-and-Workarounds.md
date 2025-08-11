@@ -46,6 +46,7 @@ This is a default Foundry functionality. They should get prompted to pick their 
 - An issue where all flying creatures difficulty keeps raising every time their adversary sheet is being opened.
 - An issue that is preventing custom subclasses and classes to work correctly. This is currently being investigated.
 - An issue with level up advancements when experience bonus is selected.
+- An issue where the new feature to share features between Adversaries is not working.
 
 ### Rogue
 
