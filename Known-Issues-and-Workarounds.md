@@ -45,7 +45,8 @@ This is a default Foundry functionality. They should get prompted to pick their 
   - We are planning to provide more options, including a fully custom icon option, in the future.
 - An issue where all flying creatures difficulty keeps raising every time their adversary sheet is being opened.
 - An issue with level up advancements when experience bonus is selected.
-
+- Tokens are rotating wildly when moving!
+  - This is not a bug, but a feature of Foundry V13. It can be disabled per-token in the prototype token settings, or globally in the foundry settings for the token override options.
 
 ### Rogue
 
