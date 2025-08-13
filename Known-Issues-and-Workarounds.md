@@ -1,12 +1,3 @@
-## Issues with installation on the Forge hosting service
-
-Unfortunately the `Unofficial Daggerheart` System (aka `Daggerheart Core` or now `Daggerheart UO` used the same internal system ID as our system had. Due to the nature of the forge system that caused a lot of issues, the forge team is looking into it.
-
-### Workaround
-
-Install version `1.0.1` explicitly or use the manifest link https://github.com/Foundryborne/daggerheart/releases/download/1.0.1/system.json
-then right-click and pin version 1.0.1 until there is a fix for it.
-
 ## Players unable to roll Damage
 
 In order for players to make Damage rolls (not just attack rolls) they need to have the Character actor claimed in the player setup.
