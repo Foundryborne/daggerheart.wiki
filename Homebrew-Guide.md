@@ -8,4 +8,14 @@
 
 # Subclasses
 
+# Weapons
+
+# Armor
+
+# Items
+
+## Consumables
+
+## Loot
+
 # Homebrew Settings
