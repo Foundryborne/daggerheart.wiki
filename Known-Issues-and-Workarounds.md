@@ -22,20 +22,14 @@ This is a default Foundry functionality. They should get prompted to pick their 
 - It is currently not possible to change a class or subclass after finishing character creation. This is intended, but the team is exploring if it is possible to allow this in the future.
 - An issue where the Subclasses are not filtered in the Compendium Browser during character creation. We are working on a fix for this.
   - As a workaround you can open the Subclasses Compendium and drag in the subclass item from there. In the compendium subclasses are sorted into folders for each class.
-- An issue that prevents adversaries main attacks stats to be displayed in the sidebar (like Range). This will be fixed in the Care Package 2 patch.
 - The system currently displays some sheets and windows incorrectly when the "light" theme is selected in Foundry. This makes some texts hard to read.
   - Please set your Foundry theme to "dark" until we fully support the "light" theme as well.
-- An issue where damage rolls say that they deal x Hit Points damage instead of just x Damage.
-  - This is just a display issue, the mechanics are working correctly. It will be fixed in the Care Package 1 patch.
-- An issue where all portraits are centered on character, adversary and companion sheets, leading to cut off artwork in some cases.
-  - A fix for this is already being implemented and will ship with the Care Package 1 patch.
-  - As a workaround please make sure you use a square image as the portrait.
+- There are also display issues with sheets when the "Low Performance Mode" is enabled. We recommend to disable the low performance mode for now.
 - An issue where in some cases dice rolls are not showing up in chat for all users until they reload the page.
   - This issue is currently being investigated and seems to be related to the Dice So Nice integration. If you have this bug appear without having the Dice So Nice module *installed* please let us know!
 - It is currently not possible to use custom icons for the fear tracker, only the 2 default options are available.
   - We are planning to provide more options, including a fully custom icon option, in the future.
 - An issue where all flying creatures difficulty keeps raising every time their adversary sheet is being opened.
-- An issue with level up advancements when experience bonus is selected.
 - Tokens are rotating wildly when moving!
   - This is not a bug, but a feature of Foundry V13. It can be disabled per-token in the prototype token settings, or globally in the foundry settings for the token override options.
 
