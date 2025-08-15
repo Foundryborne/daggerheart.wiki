@@ -1,4 +1,4 @@
-## Players unable to roll Damage
+## Players unable to roll Damage or show up as Adversaries in the Spotlight Tracker
 
 In order for players to make Damage rolls (not just attack rolls) they need to have the Character actor claimed in the player setup.
 
