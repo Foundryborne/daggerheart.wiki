@@ -6,3 +6,6 @@ The compendium Browser lets you browse every compendium option, as well as searc
 <img width="811" height="612" alt="image" src="https://github.com/user-attachments/assets/fad252da-9329-4f21-8d26-7cddfb733e3c" />
 
 <img width="811" height="612" alt="image" src="https://github.com/user-attachments/assets/e9d77ee1-7b68-4724-abfa-5aa86fbe658e" />
+
+The feature to add your own compendium to the compendium browser will be added at a later point.
+You can still use your homebrew creations during character creation, you just have to drag in the choices from your compendium directly.
