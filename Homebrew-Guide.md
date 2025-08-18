@@ -78,7 +78,7 @@ In the Settings Tab you can select your new domain, as well as the type, level, 
 <img width="469" height="719" alt="image" src="https://github.com/user-attachments/assets/2080b1e8-d1a8-4112-89eb-e9e51c04b0ff" />
 
 
-
+And lastly you can set up any actions and effects in their respective tabs. Please see below for details on actions and effects.
 
 # Classes
 
