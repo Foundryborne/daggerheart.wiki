@@ -10,6 +10,7 @@ This is a default Foundry functionality. They should get prompted to pick their 
 
 <img width="473" height="260" alt="image" src="https://github.com/user-attachments/assets/415312a2-4879-4f02-b37b-a732dc8f25f4" />
 
+Then select the correct Character from the dropdown list and save.
 
 ## Other known issues
 
