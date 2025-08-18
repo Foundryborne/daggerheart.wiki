@@ -21,6 +21,18 @@ As with all Features you can add a resource, actions and effects. Please see bel
 
 # Communities
 
+To create a custom community first create a new Community item.
+
+<img width="338" height="257" alt="image" src="https://github.com/user-attachments/assets/5f8871e3-408a-4ada-ac77-4fcfba679ce9" />
+
+
+Click the placeholder Art to replace it.
+
+<img width="465" height="718" alt="image" src="https://github.com/user-attachments/assets/da559224-673a-44f3-8d58-0de766a475d1" />
+
+
+You can now add the Description, Features and Effects to the community. For Features and Effects please see their entries below.
+
 # Domains
 
 # Classes
@@ -38,5 +50,7 @@ As with all Features you can add a resource, actions and effects. Please see bel
 ## Loot
 
 ## Features
+
+## Effects
 
 # Homebrew Settings
