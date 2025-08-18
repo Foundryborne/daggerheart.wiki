@@ -22,7 +22,7 @@ This enrichment makes a Duality Roll button. Clicking this button performs a Dua
 
 ### Template
 This enrichment makes a Template button. Clicking this button creates a Template for you to place on the canvas.
-* Types: `circle`,`cone`, `inFront`, `rectangle`, `ray`
+* Types: `circle`,`cone`, `inFront`, `rect`, `ray`
 * Range: `Melee`,`VeryClose`,`Close`,`Far`,`VeryFar`. Alternatively: `m`,`vc`,`c`,`f`,`vf`.
 * `@Template[type:circle|range:close]` - Creates a Circle Template with range Close. 
 
