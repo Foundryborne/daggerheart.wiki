@@ -58,6 +58,26 @@ The new Domain is selected and you can change the default Icon and enter a descr
 
 <img width="602" height="756" alt="image" src="https://github.com/user-attachments/assets/c4f3dbb5-d61f-46bb-b0bd-059889b11177" />
 
+## Domain Cards
+
+Now you can create a new Card for your Custom Domain. First create a new Domain Card Item.
+
+<img width="337" height="268" alt="image" src="https://github.com/user-attachments/assets/516f6f33-1604-4ab0-a5d9-e3b9e2cc2398" />
+
+
+Then you can Enter the description as well as replace the default artwork for it.
+
+<img width="469" height="719" alt="image" src="https://github.com/user-attachments/assets/939d27c9-cc23-4ef2-9fd4-9ccc5da5e4ae" />
+
+
+<img width="469" height="719" alt="image" src="https://github.com/user-attachments/assets/dde1cabb-a0dd-45fb-90df-6659d69d1154" />
+
+
+In the Settings Tab you can select your new domain, as well as the type, level, and recall cost.
+
+<img width="469" height="719" alt="image" src="https://github.com/user-attachments/assets/2080b1e8-d1a8-4112-89eb-e9e51c04b0ff" />
+
+
 
 
 # Classes
