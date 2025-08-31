@@ -35,32 +35,9 @@ Click the placeholder Art to replace it.
 
 You can now add the Description, Features and Effects to the community. For Features and Effects please see their entries below.
 
-# Domains
-
-In order to set up a custom domain please go to the System Settings:
-
-<img width="349" height="337" alt="image" src="https://github.com/user-attachments/assets/b6c3c6ea-4f06-4ad5-adf3-8b1052795d17" />
-
-Game Settings > Configure Settings > Daggerheart > Configure Homebrew
-
-<img width="805" height="705" alt="image" src="https://github.com/user-attachments/assets/caa0b5c6-809e-49e6-b072-3c03046cdac5" />
-
-
-Go to the Domains Tab and click the + Icon next to Homebrew Domains
-
-<img width="620" height="457" alt="image" src="https://github.com/user-attachments/assets/9c24a4ff-0ba5-4d2d-9830-701bc87cb24d" />
-
-
-Enter a name for your new Domain (*The Name can not be changed later!*)
-
-<img width="419" height="200" alt="image" src="https://github.com/user-attachments/assets/3ade2341-64fc-460d-b406-4dfec8dd4afa" />
-
-
-The new Domain is selected and you can change the default Icon and enter a description.
-
-<img width="602" height="756" alt="image" src="https://github.com/user-attachments/assets/c4f3dbb5-d61f-46bb-b0bd-059889b11177" />
-
 ## Domain Cards
+
+In order to create a new Domain please see the Domain section in the Homebrew Settings below.
 
 Now you can create a new Card for your Custom Domain. First create a new Domain Card Item.
 
@@ -495,7 +472,28 @@ You can enable the Currency Override and then rename any of the currencies.
 
 ## Domains
 
-See `Domain Cards` above.
+In order to set up a custom domain please go to the System Settings:
+
+<img width="349" height="337" alt="image" src="https://github.com/user-attachments/assets/b6c3c6ea-4f06-4ad5-adf3-8b1052795d17" />
+
+Game Settings > Configure Settings > Daggerheart > Configure Homebrew
+
+<img width="805" height="705" alt="image" src="https://github.com/user-attachments/assets/caa0b5c6-809e-49e6-b072-3c03046cdac5" />
+
+
+Go to the Domains Tab and click the + Icon next to Homebrew Domains
+
+<img width="620" height="457" alt="image" src="https://github.com/user-attachments/assets/9c24a4ff-0ba5-4d2d-9830-701bc87cb24d" />
+
+
+Enter a name for your new Domain (*The Name can not be changed later!*)
+
+<img width="419" height="200" alt="image" src="https://github.com/user-attachments/assets/3ade2341-64fc-460d-b406-4dfec8dd4afa" />
+
+
+The new Domain is selected and you can change the default Icon and enter a description.
+
+<img width="602" height="756" alt="image" src="https://github.com/user-attachments/assets/c4f3dbb5-d61f-46bb-b0bd-059889b11177" />
 
 ## Downtime
 
