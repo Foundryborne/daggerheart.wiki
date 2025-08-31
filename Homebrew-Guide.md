@@ -37,7 +37,7 @@ You can now add the Description, Features and Effects to the community. For Feat
 
 ## Domain Cards
 
-In order to create a new Domain please see the Domain section in the Homebrew Settings below.
+In order to create a new Domain please see the [Domains](#domain) section below.
 
 Now you can create a new Card for your Custom Domain. First create a new Domain Card Item.
 
