@@ -168,6 +168,8 @@ Actions are used for spells and abilities, and are usually used for Domain Cards
 
 ## Attack Action
 
+The `Attack Action` should be used for Weapon- or Spell Attacks, or basically anything that requires an **Attack Roll** and then deals damage to a resource.
+
 - Base
 	+ Identity
 		* Name
@@ -211,6 +213,8 @@ Actions are used for spells and abilities, and are usually used for Domain Cards
 
 ## Healing Action
 
+The `Healing Action` should be used whenever you want to restore or clear Hope, Stress, HP, Fear, Armor Slots...
+
 - Base
 	+ Identity
 		* Name
@@ -248,6 +252,8 @@ Actions are used for spells and abilities, and are usually used for Domain Cards
 	+ Effects
 
 ## Damage Action
+
+The `Damage Action` should be used if you want to immediately deal damage to a resource (without an attack roll).
 
 - Base
 	+ Identity
