@@ -15,18 +15,10 @@ Then select the correct Character from the dropdown list and save.
 ## Other known issues
 
 - Death Moves currently have to be rolled manually and are not yet automated.
-- Tag team rolls are not currently automated as we first need to implement a way for the players to choose which roll to use.
-- An issue where the level filter does not work correctly for the chosen subclass domain.
 - An issue that prevented the roll-able tables for Loot and Consumables to be included with the system.
   - You can manually create the roll tables from the Loot and Consumables compendium as a workaround.
 - It is currently not possible to change a class or subclass after finishing character creation. This is intended, but the team is exploring if it is possible to allow this in the future.
-- An issue where the Subclasses are not filtered in the Compendium Browser during character creation. We are working on a fix for this.
-  - As a workaround you can open the Subclasses Compendium and drag in the subclass item from there. In the compendium subclasses are sorted into folders for each class.
-- The system currently displays some sheets and windows incorrectly when the "light" theme is selected in Foundry. This makes some texts hard to read.
-  - Please set your Foundry theme to "dark" until we fully support the "light" theme as well.
-- There are also display issues with sheets when the "Low Performance Mode" is enabled. We recommend to disable the low performance mode for now.
-- An issue where in some cases dice rolls are not showing up in chat for all users until they reload the page.
-  - This issue is currently being investigated and seems to be related to the Dice So Nice integration. If you have this bug appear without having the Dice So Nice module *installed* please let us know!
+- There are display issues with sheets when the "Low Performance Mode" is enabled. We recommend to disable the low performance mode for now.
 - It is currently not possible to use custom icons for the fear tracker, only the 2 default options are available.
   - We are planning to provide more options, including a fully custom icon option, in the future.
 - Tokens are rotating wildly when moving!
