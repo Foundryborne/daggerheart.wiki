@@ -67,6 +67,7 @@ h1 {
 }
 ```
 
+# Typography
 The typography was chosen to bring the `fancy` pillar in the system design. Similar to colors, it was applied to the rule of three to build the hierarchy of fonts to be used in most of applications. The font size can be adjusted to fit in the module project. 
 
 <img width="auto" height="280" alt="Font Family" src="https://github.com/user-attachments/assets/c61fb42a-43af-4bb8-ac7d-579404eafba8" />
