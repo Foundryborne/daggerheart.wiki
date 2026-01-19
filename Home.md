@@ -18,6 +18,8 @@ Welcome to the Foundryborne Daggerheart wiki!
 
 [Dice Rolls & Chat Commands](https://github.com/Foundryborne/daggerheart/wiki/Dice-Rolls-&-Chat-Commands)
 
+[Triggers](https://github.com/Foundryborne/daggerheart/wiki/Triggers)
+
 [System Settings](https://github.com/Foundryborne/daggerheart/wiki/System-Settings)
 
 [Known Issues & Workarounds](https://github.com/Foundryborne/daggerheart/wiki/Known-Issues-and-Workarounds)
