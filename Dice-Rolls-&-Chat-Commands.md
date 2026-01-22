@@ -12,7 +12,7 @@ This command performs a Duality roll with various optional parameters that can b
 * `/dr advantage=true` - Rolls a Duality Roll with advantage (d6).
 * `/dr disadvantage=true` - Rolls a Duality Roll with disadvantage (d6).
 
-### Fate Roll
+### Fate Roll (Not released yet)
 This command performs a Fate roll.
 * `/fr` or `fr type=hope` - Rolls a Hope Fate Roll.
 * `/fr type=fear` - Rolls a Fear Hope Roll.
@@ -25,7 +25,7 @@ This enrichment makes a Duality Roll button. Clicking this button performs a Dua
 * `[[/dr]]`
 * `[[/dr reaction=true trait=instinct difficulty=16]]{Petryifying Gaze}` - A reaction button with a flavor label.
 
-### Fate Button
+### Fate Button (Not released yet)
 This enrichment makes a Fate Roll Buttons. Clicking this button performs a Fate Roll.
 * `[[/fr]]`
 * `[[/fr type=fear]]{Your Doom Is Near}` - A Fear Fate Roll with a flavor label.
