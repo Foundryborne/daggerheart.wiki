@@ -24,6 +24,7 @@ Text enrichment is when you write something, and it's transformed into something
 ### Duality Button
 This enrichment makes a Duality Roll button. Clicking this button performs a Duality Roll with various optional parameters (see the Duality Roll chat command for details).
 * `[[/dr]]`
+* `[[/dr trait=strength difficulty=14 grantResources=true]]`
 * `[[/dr reaction=true trait=instinct difficulty=16]]{Petryifying Gaze}` - A reaction button with a flavor label.
 
 ### Fate Button (Not released yet)
