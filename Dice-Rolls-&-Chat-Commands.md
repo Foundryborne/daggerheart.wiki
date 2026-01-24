@@ -11,6 +11,7 @@ This command performs a Duality roll with various optional parameters that can b
 * `/dr reaction=true` - Rolls a Duality Roll preset as a reaction.
 * `/dr advantage=true` - Rolls a Duality Roll with advantage (d6).
 * `/dr disadvantage=true` - Rolls a Duality Roll with disadvantage (d6).
+* `/dr grantResources=true` Rolls a Duality Roll using hope/fear automation if active.
 
 ### Fate Roll (Not released yet)
 This command performs a Fate roll.
