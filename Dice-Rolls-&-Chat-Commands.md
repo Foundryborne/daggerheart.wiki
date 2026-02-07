@@ -13,7 +13,7 @@ This command performs a Duality roll with various optional parameters that can b
 * `/dr disadvantage=true` - Rolls a Duality Roll with disadvantage (d6).
 * `/dr grantResources=true` Rolls a Duality Roll using hope/fear automation if active.
 
-### Fate Roll (Not released yet)
+### Fate Roll
 This command performs a Fate roll.
 * `/fr` or `fr type=hope` - Rolls a Hope Fate Roll.
 * `/fr type=fear` - Rolls a Fear Hope Roll.
