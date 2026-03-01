@@ -1,4 +1,4 @@
-We generally recommend to create a custom compendium or folder to store your creations in. After linking different features and classes/subclasses they should no longer be moved as that might break things.
+We generally recommend to create a custom compendium to store your creations in, this will also make them available in the compendium browser (optional, you can disable each compendium in the compendium browser as well!). After linking different features and classes/subclasses they should no longer be moved as that might break things.
 
 Options marked in **bold** are mandatory (though they usually get a default value)
 
