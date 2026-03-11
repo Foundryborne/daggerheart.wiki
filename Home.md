@@ -24,4 +24,6 @@ Welcome to the Foundryborne Daggerheart wiki!
 
 [Known Issues & Workarounds](https://github.com/Foundryborne/daggerheart/wiki/Known-Issues-and-Workarounds)
 
+[Module Builder Information](https://github.com/Foundryborne/daggerheart/wiki/Module-Builder-Information)
+
 [Theming and Style Rules](https://github.com/Foundryborne/daggerheart/wiki/Theming-and-Style-Rules)
