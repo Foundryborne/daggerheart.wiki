@@ -27,7 +27,7 @@ This enrichment makes a Duality Roll button. Clicking this button performs a Dua
 * `[[/dr trait=strength difficulty=14 grantResources=true]]`
 * `[[/dr reaction=true trait=instinct difficulty=16]]{Petryifying Gaze}` - A reaction button with a flavor label.
 
-### Fate Button (Not released yet)
+### Fate Button
 This enrichment makes a Fate Roll Buttons. Clicking this button performs a Fate Roll.
 * `[[/fr]]`
 * `[[/fr type=fear]]{Your Doom Is Near}` - A Fear Fate Roll with a flavor label.
