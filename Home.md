@@ -27,3 +27,5 @@ Welcome to the Foundryborne Daggerheart wiki!
 [Module Builder Information](https://github.com/Foundryborne/daggerheart/wiki/Module-Builder-Information)
 
 [Theming and Style Rules](https://github.com/Foundryborne/daggerheart/wiki/Theming-and-Style-Rules)
+
+[V14 Compendium Updates](https://github.com/Foundryborne/daggerheart/wiki/V14-Compendium-Updates)
