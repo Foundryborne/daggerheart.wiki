@@ -1,4 +1,4 @@
-As with any Foundry system, you make a module and define a few `compendiums` to store your items, journals or other entities in to distribute them to others. There are however some extra considerations if you are adding specific homebrew, and some help on those are found below:
+As with any Foundry system, you make a module and define a few `compendiums` to store your items, journals or other entities in to distribute them to others. There are however some extra considerations if you are adding specific homebrew, and some help on those is found below:
 
 ## Custom Domains
 If you are adding custom domains for your classes and domain cards, then those domains need to always be present when the module is active.
