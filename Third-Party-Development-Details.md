@@ -87,3 +87,9 @@ Hooks.once('init', () => {
     };
 });
 ```
+
+## Custom Attribution Sources
+If you want to add a new attribution source to the system you can register them with `CONFIG.DH.GENERAL.attributionSources` in the Foundry init hook.
+```js
+CONFIG.DH.GENERAL.attributionSources.forevermore = { label: "Forevermore", values: [{ label: "Campaign - Forevermore" }] }
+```
