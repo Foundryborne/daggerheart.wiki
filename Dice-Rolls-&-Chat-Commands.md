@@ -34,7 +34,7 @@ This enrichment makes a Fate Roll Buttons. Clicking this button performs a Fate 
 
 ### Template
 This enrichment makes a Template button. Clicking this button creates a Template for you to place on the canvas.
-* Types: `circle`,`cone`, `inFront`, `rect`, `ray`
+* Types: `circle`,`cone`, `inFront`, `rectangle`, `line`
 * Range: `Melee`,`VeryClose`,`Close`,`Far`. Alternatively: `m`,`vc`,`c`,`f`.
 * `@Template[type:circle|range:close]` - Creates a Circle Template with range Close. 
 
