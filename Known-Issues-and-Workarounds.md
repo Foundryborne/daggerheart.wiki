@@ -14,9 +14,6 @@ Then select the correct Character from the dropdown list and save.
 
 ## Other known issues
 
-- Death Moves currently have to be rolled manually and are not yet automated.
-- An issue that prevented the roll-able tables for Loot and Consumables to be included with the system.
-  - You can manually create the roll tables from the Loot and Consumables compendium as a workaround.
 - It is currently not possible to change a class or subclass after finishing character creation. This is intended, but the team is exploring if it is possible to allow this in the future.
 - There are display issues with sheets when the "Low Performance Mode" is enabled. We recommend to disable the low performance mode for now.
 - It is currently not possible to use custom icons for the fear tracker, only the 2 default options are available.
@@ -31,7 +28,6 @@ Then select the correct Character from the dropdown list and save.
 
 ### Wizard
 
-- *Strange Patterns*: the value can be saved, but there is no automation attached to it yet
 - *Face Your Fear*: currently has no mechanics attached to it, but you can simply add `1d10` in the situational bonus field when making the roll.
 - An issue where a School of Knowledge Wizard can only choose two domain cards on character creation.
   - As a workaround you can add additional Domain Cards to the character sheet manually.
