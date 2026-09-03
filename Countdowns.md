@@ -1,51 +1,33 @@
-This page explains how to use narrative countdowns
+This page explains how to use Countdowns.
 
-## Setting up a narrative countdown
+## Countdown UI
 
-At the end of Foundrys "Journal" pane you can find the _Narrative Countdowns_ button.
+In the top right corner, next to the sidebar you will find the Countdown UI:
 
-<img width="302" height="50" alt="image" src="https://github.com/user-attachments/assets/bf570529-a61e-41c3-8425-c434ee37cbad" />
+<img width="403" height="102" alt="Screenshot_20260903_190406" src="https://github.com/user-attachments/assets/d15dfc85-d67e-4db1-b7b8-e0b061559fa6" />
 
-Clicking that button opens the Narrative Countdowns window
+It also has a minimized view that can be toggled with the small two arrows icon on the right:
 
-<img width="382" height="319" alt="image" src="https://github.com/user-attachments/assets/871463b5-dfae-49cf-bbde-38435b709cf2" />
+<img width="403" height="102" alt="Screenshot_20260903_190415" src="https://github.com/user-attachments/assets/2e8598be-bd97-4028-8b90-7293d8432a28" />
 
-Using the "Add Countdown" button you can add a new countdown:
+## Adding a Countdown
 
-<img width="382" height="319" alt="image" src="https://github.com/user-attachments/assets/d591f21f-f8b6-4094-a7af-0ce5473a7fde" />
+To add a new Countdown click on the wrech icon:
 
-Then you can set the name for the new countdown, the current and maximum value for the countdown, and the type
+<img width="631" height="185" alt="Screenshot_20260903_190428" src="https://github.com/user-attachments/assets/806d5c26-ec2f-4b09-a30e-255b9d540265" />
 
-<img width="172" height="135" alt="image" src="https://github.com/user-attachments/assets/c8021ae3-69ff-4f0d-b593-1ab0160bf0d6" />
+Then click the New Countdown button and fill in the details:
 
-For the countdown type you have these options:
+<img width="631" height="380" alt="Screenshot_20260903_190454" src="https://github.com/user-attachments/assets/cb1ce71c-3334-492f-b6d7-41e014338321" />
 
-* Spotlight
-* Character Attack
-* Custom
+## Countdown Filters
 
-Which will be explained below. You can also set a custom icon for the image by clicking on it, and the permissions for the countdown (player visibility) by clicking on the icon with the 3 people. You can also delete any countdown by clicking on the trashcan icon.
+After setting up multiple Countdown Types (Short Term, Long Term, Narrative) you can filter the display for each category in the top:
 
-You can also use the _Toggle Simple View_ button in the window titlebar to switch to a more simple view, which is especially useful when having multiple countdowns active.
+<img width="382" height="143" alt="Screenshot_20260903_190525" src="https://github.com/user-attachments/assets/e9650506-e66b-4b23-81bd-f1445080ec19" />
 
-<img width="384" height="318" alt="image" src="https://github.com/user-attachments/assets/a9a32651-fd8c-4290-b969-7c83c5634885" />
-
-### Countdown Types
-
-**Spotlight**
-
-The countdown automatically decreases on spotlight change.
-
-**Character Attack**
-
-The countdown automatically decreases whenever an `AttackAction` is successfully used.
-
-**Custom**
-
-The countdown only change when left- or right-clicking on it.
+<img width="382" height="180" alt="Screenshot_20260903_190549" src="https://github.com/user-attachments/assets/984a44c2-0340-41f9-a778-34d9a23f9936" />
 
 
-## Using the Narrative Countdown
-
-In the simple view, left-clicking a countdown will lower the current value, and right-clicking it will increase the value.
+<img width="382" height="180" alt="Screenshot_20260903_190555" src="https://github.com/user-attachments/assets/2b67fc16-aa07-4d6f-b158-8a7530efb224" />
 
